@@ -1,4 +1,4 @@
 <?php return [
     'groupCount' => 287,
-    'validIsbnCount' => 1026221660
+    'validIsbnCount' => 1026221860
 ];
